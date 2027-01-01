@@ -11,3 +11,6 @@
 @media(max-width:500px){.top{font-size:11px;padding:7px 8px}#sound{right:86px}}
 
 body.cine #pad,body.cine #acts,body.cine #pause{display:none}body.ending .top{display:none}
+
+#install{left:10px;top:calc(52px + env(safe-area-inset-top));background:#b8860bee;border-color:#ffd54f}
+body.ending #install{display:none}
