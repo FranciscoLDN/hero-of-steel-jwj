@@ -15,3 +15,19 @@ body.cine #pad,body.cine #acts,body.cine #pause{display:none}body.ending .top{di
 #install{left:10px;top:calc(52px + env(safe-area-inset-top));background:#b8860bee;border-color:#ffd54f}
 body.ending #install{display:none}
 @media(orientation:portrait){#pad{width:104px;height:104px;left:8px;bottom:10px}#acts{transform:scale(.76);transform-origin:bottom right;right:4px;bottom:6px}.top{font-size:10px;padding:6px 7px}#sound{right:78px}#install{top:calc(44px + env(safe-area-inset-top))}}
+
+/* sem selecao/long-press: segurar direcional ou botao nao abre menu Copiar/Selecionar */
+html,body,canvas,button,#pad,#pad button,#acts,#acts button,.top,.btn,span{
+ -webkit-user-select:none!important;user-select:none!important;
+ -webkit-touch-callout:none!important;
+ -webkit-tap-highlight-color:transparent;
+ touch-action:none;
+}
+canvas,img{-webkit-user-drag:none}
+::selection{background:transparent}
+
+/* direcional maior (pedido Francisco 2027-01-01) */
+#pad{width:156px;height:156px;left:12px;bottom:14px}
+#pad button{font-size:30px;border-radius:16px}
+@media(orientation:landscape){#pad{width:156px;height:156px;bottom:30px}}
+@media(orientation:portrait){#pad{width:138px;height:138px;left:8px;bottom:12px}#pad button{font-size:26px}}
